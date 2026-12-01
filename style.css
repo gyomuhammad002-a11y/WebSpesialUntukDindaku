@@ -1,0 +1,284 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #fff0f5, #f3e5ff, #ffe4ec);
+    color: #65344f;
+    min-height: 100vh;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 3px 15px #e9a6c3;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav h2 {
+    color: #ed4c91;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #9c4676;
+    font-weight: bold;
+}
+
+.menu a:hover,
+.menu a.active {
+    color: #ed4c91;
+    border-bottom: 2px solid #ed4c91;
+}
+
+section {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+section h1 {
+    color: #d83d88;
+    margin-bottom: 30px;
+}
+
+.hero {
+    padding: 110px 20px;
+    min-height: 550px;
+    background: linear-gradient(120deg, #ffc1d9, #d9b5ff, #ffd6e8);
+}
+
+.hero h1 {
+    font-size: 42px;
+}
+
+.hero h1 span {
+    color: #d62979;
+}
+
+.hero p {
+    line-height: 2;
+}
+
+.subtitle {
+    letter-spacing: 3px;
+}
+
+.btn {
+    display: inline-block;
+    background: linear-gradient(45deg, #ef4d91, #a45be8);
+    color: white;
+    padding: 13px 25px;
+    border-radius: 30px;
+    margin: 25px 10px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 5px 20px #d77bad;
+}
+
+.big-heart {
+    font-size: 80px;
+    margin-top: 30px;
+    animation: detak 1s infinite;
+}
+
+@keyframes detak {
+    50% { transform: scale(1.3); }
+}
+
+.profile-card {
+    background: white;
+    max-width: 500px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px #e6a7c5;
+    line-height: 1.8;
+}
+
+.profile-card img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid #ffc1dc;
+    margin-bottom: 15px;
+}
+
+.profile-card h2 {
+    color: #d83d88;
+}
+
+.nickname {
+    color: #d65b9b;
+}
+
+.biodata {
+    background: #fff0f7;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: left;
+    margin-top: 20px;
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.photo {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #e6a7c5;
+    transition: 0.3s;
+    width: 260px;
+}
+
+.photo:hover {
+    transform: rotate(-3deg) scale(1.05);
+}
+
+.photo img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.photo h3 {
+    margin-top: 15px;
+    color: #d83d88;
+}
+
+.envelope {
+    background: white;
+    max-width: 350px;
+    padding: 35px;
+    margin: auto;
+    border-radius: 20px;
+    cursor: pointer;
+    box-shadow: 0 5px 20px #e6a7c5;
+}
+
+.envelope-icon {
+    font-size: 70px;
+}
+
+.letter {
+    display: none;
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 35px;
+    background: #fff8ee;
+    border: 2px dashed #e9a0b9;
+    border-radius: 15px;
+    line-height: 2;
+    animation: muncul 0.7s;
+}
+
+.letter h2,
+.letter h3 {
+    color: #d83d88;
+    margin-bottom: 15px;
+}
+
+@keyframes muncul {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.secret {
+    background: linear-gradient(120deg, #ffc9e1, #e6d0ff);
+    min-height: 500px;
+}
+
+.secret-card {
+    background: white;
+    max-width: 500px;
+    padding: 40px;
+    border-radius: 25px;
+    margin: auto;
+    box-shadow: 0 5px 20px #e6a7c5;
+}
+
+#rahasiaText {
+    color: #d62979;
+    margin-top: 25px;
+    line-height: 1.8;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #a34b82;
+    color: white;
+}
+
+body.dark {
+    background: #24172c;
+    color: #ffe0f0;
+}
+
+body.dark nav,
+body.dark .profile-card,
+body.dark .photo,
+body.dark .envelope,
+body.dark .secret-card {
+    background: #39233e;
+    color: white;
+}
+
+body.dark .biodata {
+    background: #4a2c50;
+}
+
+@media(max-width: 700px) {
+    nav {
+        justify-content: center;
+    }
+
+    .menu {
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .gallery {
+        flex-direction: column;
+        align-items: center;
+    }
+}
